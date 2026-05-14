@@ -167,7 +167,7 @@ npm install
 
 ## 4️⃣ Create .env File
 PORT=5000
-MONGO_URI=mongodb+srv://nar345982_db_user:vGkJ162o6kXLO0jN@userdataquery.tgbsg53.mongodb.net/?appName=userdataquery
+MONGO_URI=your_mongodb_connection_string
 
 ## 5️⃣ Run Backend
 
